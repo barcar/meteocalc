@@ -63,7 +63,7 @@ To install this fork's development branch from GitHub (requires Git):
 
 .. code-block:: shell
 
-    $ pip install 'git+https://github.com/barcar/meteocalc.git@fork-specific-readme'
+    $ pip install 'git+https://github.com/barcar/meteocalc.git@master'
 
 The development branch can also build a Python 3 wheel with
 ``python -m build`` (after installing ``build``).
