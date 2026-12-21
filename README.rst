@@ -49,8 +49,16 @@ Install
 -------
 
 The ``meteocalc`` release on PyPI belongs to the upstream project, not this
-fork. No release of this fork has been published to PyPI. To install the
-upstream release:
+fork. This fork is planned for publication under the separate PyPI
+distribution name ``meteocalc2``. It has not been published yet; after
+publication, the planned install command will be:
+
+.. code-block:: shell
+
+    $ pip install meteocalc2
+
+The installed Python package will continue to be imported as ``meteocalc``.
+Until the fork is published, you can install the upstream release:
 
 .. code-block:: shell
 
@@ -116,6 +124,12 @@ Usage
 
 History
 =======
+
+Unreleased
+----------
+
+* Plan to publish this fork to PyPI as ``meteocalc2``; the import package
+  remains ``meteocalc``.
 
 
 v 1.1.0 - 2019-04-30
